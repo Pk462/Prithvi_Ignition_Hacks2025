@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * Ocean-themed design system for microplastic pollution monitoring
+   * Colors are optimized for environmental data visualization
+   */
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 210 20% 8%;
+
+    --card: 210 20% 98%;
+    --card-foreground: 210 20% 8%;
+
+    --popover: 210 20% 98%;
+    --popover-foreground: 210 20% 8%;
+
+    --primary: 195 100% 35%;
+    --primary-foreground: 210 20% 98%;
+
+    --secondary: 197 71% 90%;
+    --secondary-foreground: 195 100% 25%;
+
+    --muted: 197 71% 95%;
+    --muted-foreground: 210 10% 40%;
+
+    --accent: 190 95% 50%;
+    --accent-foreground: 210 20% 8%;
+
+    --destructive: 0 100% 67%;
+    --destructive-foreground: 210 20% 98%;
+
+    --border: 197 30% 88%;
+    --input: 197 30% 92%;
+    --ring: 195 100% 50%;
+
+    --radius: 0.75rem;
+
+    /* Custom colors for pollution levels */
+    --pollution-low: 120 60% 50%;
+    --pollution-medium: 45 100% 50%;
+    --pollution-high: 0 100% 50%;
+    --pollution-critical: 320 100% 40%;
+
+    /* Ocean theme colors */
+    --ocean-deep: 210 100% 15%;
+    --ocean-mid: 200 100% 35%;
+    --ocean-light: 190 100% 85%;
+    --coral: 15 100% 70%;
+  }
+
+  .dark {
+    --background: 210 30% 8%;
+    --foreground: 210 20% 95%;
+
+    --card: 210 25% 12%;
+    --card-foreground: 210 20% 95%;
+
+    --popover: 210 25% 12%;
+    --popover-foreground: 210 20% 95%;
+
+    --primary: 195 100% 50%;
+    --primary-foreground: 210 30% 8%;
+
+    --secondary: 210 20% 20%;
+    --secondary-foreground: 210 20% 95%;
+
+    --muted: 210 20% 15%;
+    --muted-foreground: 210 10% 60%;
+
+    --accent: 190 95% 60%;
+    --accent-foreground: 210 30% 8%;
+
+    --destructive: 0 100% 60%;
+    --destructive-foreground: 210 20% 95%;
+
+    --border: 210 20% 20%;
+    --input: 210 20% 18%;
+    --ring: 195 100% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
